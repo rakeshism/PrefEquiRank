@@ -43,4 +43,7 @@ for m, ks in ((A, (54, 36)), (N, (5554, 5170)), (Q, (5554, 5170))):
     P.use_qws(); assert tuple(got) == ks, (m, got)
 J = read("results/lambdamart/*.csv"); J = J[J.lists == 20].pivot(index="seed", columns="setting", values="ndcg5"); w_ = [int((M[t][A] > J[t]).sum()) for t in SET]; assert min(holm([wil(M[t][A] - J[t]) for t in SET])) > .05
 say("it then reaches {}, {} and {} in the".format(*(f3(J[t].mean()) for t in SET))); say(f"wins {w_[0]}, {w_[1]} and {w_[2]} of the 10 runs")
+rq = {d: read(f"results/requirements/{d}_seed*.csv") for d in ("qws", "ws")}; rm = lambda d, p_, c, m=A: rq[d][(rq[d].part == p_) & (rq[d].condition == c)][m].mean(); rg = lambda d, p_, c: rm(d, p_, c) - rm(d, p_, c, S2)
+assert f3(rg("qws", "sla", "70-90")) == f3(rg("ws", "sla", "70-90")); say(f"shrinks to {f3(rg('qws','sla','70-90'))} for the strictest thresholds"); say(f"only {100*rm('qws','sla','70-90','services_ok'):.0f}\\% of the services on QWS and {100*rm('ws','sla','70-90','services_ok'):.0f}\\% on WS-DREAM"); say(f"in {pc(rm('qws','sla','70-90','none_meets_sla'))} and {pc(rm('ws','sla','70-90','none_meets_sla'))} of the lists")
+say(f"by {f3(rg('qws','step','100%'))} on QWS and {f3(rg('ws','step','100%'))} on WS-DREAM"); say(f"availability first ({f3(rg('qws','step','100%, availability first'))}, 7 of 10 runs)"); say(f"(from {f3(rm('ws','step','100%'))} to {f3(rm('ws','step','100%, retrained'))})"); say(f"only {100*rq['qws'].share_above_99.mean():.0f}\\% of the services reach 99")
 print(ok, "claims in the text agree with the raw results")

@@ -187,3 +187,18 @@ def interaction_table():
     for v, l in (("chosen", "As chosen"), ("half strength", "Half strength"), ("signs reversed", "All signs reversed"), ("random signs", "Same pairs, random signs"), ("random pairs", "Seven random pairs and signs"), ("none", "No interaction")):
         g = S[S.structure == v]; e = (g[MAIN] - g["SMAA-2"]).to_numpy(); rows.append(dict(structure=v, top_changes=g.top_changes.mean(), A=g[MAIN].mean(), SMAA2=g["SMAA-2"].mean(), BWM=g.BWM.mean(), diff=e.mean(), wins=int((e > 0).sum()), p=wx(e))); r = rows[-1]; tr.append(f"{l} & {100 * r['top_changes']:.0f}\\% & {r['A']:.3f} & {r['SMAA2']:.3f} & {f3(r['diff'])} ({r['wins']})")
     tex("interactions", "lcccc", ["Interaction structure", "Best changes", "Pref.-A", "SMAA-2", "Gain (won)"], tr); return save(pd.DataFrame(rows), "interactions")
+
+def requirements_table():
+    """Other SLA requirements and a sharp availability requirement (protocol 7)."""
+    S = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(f"{RES}/requirements/*_seed*.csv"))]); rows, tr, P_ = [], [], {}
+    lab = [("sla", "none", "No user has an SLA"), ("sla", "10-40", "Every user, 10th--40th percentile"), ("sla", "40-70", "Every user, 40th--70th percentile"), ("sla", "70-90", "Every user, 70th--90th percentile"),
+           ("step", "25%", "25\\% of the users"), ("step", "50%", "50\\% of the users"), ("step", "100%", "All users"), ("step", "100%, availability first", "All users, availability first"), ("step", "100%, retrained", "All users, retrained"), ("step", "100%, availability first, retrained", "All users, availability first, retrained")]
+    gain = lambda d, part, v: (lambda g: (g, (g[MAIN] - g["SMAA-2"]).to_numpy()))(S[(S.data == d) & (S.part == part) & (S.condition == v)])
+    for d in ("qws", "ws"):
+        for part in ("sla", "step"): c = [l[1] for l in lab if l[0] == part]; P_.update({(d, part, x): p for x, p in zip(c, holm([wx(gain(d, part, x)[1]) for x in c]))})
+    for part, v, l in lab:
+        if v in ("none", "25%"): tr.append(("" if v == "none" else "\\midrule\n") + r"\multicolumn{7}{l}{\emph{" + ("SLA thresholds" if v == "none" else "Availability has value only from 99\\% upwards") + "}}" + ("" if v == "none" else r" \\"))
+        c = ["\\quad " + l]
+        for d in ("qws", "ws"): g, e = gain(d, part, v); p = P_[d, part, v]; c.append(f"{g[MAIN].mean():.3f} & {g['SMAA-2'].mean():.3f} & {f3(e.mean())} ({(e > 0).sum()}){'*' if p < .05 else ''}"); rows.append(dict(data=d, part=part, condition=v, lists=g.lists.mean(), none_meets_sla=g.none_meets_sla.mean(), services_ok=g.services_ok.mean(), A=g[MAIN].mean(), SMAA2=g["SMAA-2"].mean(), SAW=g.SAW.mean(), BWM=g.BWM.mean(), diff=e.mean(), wins=int((e > 0).sum()), p_holm=p, share_above_99=g.share_above_99.mean()))
+        tr.append(" & ".join(c))
+    tex("requirements", "lcccccc", ["Test users", r"\multicolumn{3}{c}{QWS}", r"\multicolumn{3}{c}{WS-DREAM}"], tr, [r"\cmidrule(lr){2-4}\cmidrule(lr){5-7}", r" & Pref.-A & SMAA-2 & Gain (won) & Pref.-A & SMAA-2 & Gain (won) \\"]); return save(pd.DataFrame(rows), "requirements")

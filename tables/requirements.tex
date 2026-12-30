@@ -1,0 +1,21 @@
+\begin{tabular}{lcccccc}
+\toprule
+Test users & \multicolumn{3}{c}{QWS} & \multicolumn{3}{c}{WS-DREAM} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & Pref.-A & SMAA-2 & Gain (won) & Pref.-A & SMAA-2 & Gain (won) \\
+\midrule
+\multicolumn{7}{l}{\emph{SLA thresholds}} \\
+\quad No user has an SLA & 0.892 & 0.862 & +0.030 (10)* & 0.936 & 0.912 & +0.024 (10)* \\
+\quad Every user, 10th--40th percentile & 0.911 & 0.886 & +0.025 (10)* & 0.949 & 0.929 & +0.020 (10)* \\
+\quad Every user, 40th--70th percentile & 0.949 & 0.936 & +0.012 (10)* & 0.966 & 0.954 & +0.012 (10)* \\
+\quad Every user, 70th--90th percentile & 0.983 & 0.979 & +0.005 (10)* & 0.984 & 0.979 & +0.005 (9)* \\
+\midrule
+\multicolumn{7}{l}{\emph{Availability has value only from 99\% upwards}} \\
+\quad 25\% of the users & 0.896 & 0.872 & +0.024 (10)* & 0.936 & 0.914 & +0.021 (10)* \\
+\quad 50\% of the users & 0.892 & 0.870 & +0.022 (10)* & 0.930 & 0.907 & +0.023 (10)* \\
+\quad All users & 0.882 & 0.867 & +0.016 (10)* & 0.915 & 0.890 & +0.025 (10)* \\
+\quad All users, availability first & 0.861 & 0.856 & +0.005 (7) & 0.907 & 0.876 & +0.031 (10)* \\
+\quad All users, retrained & 0.882 & 0.867 & +0.015 (10)* & 0.931 & 0.890 & +0.040 (10)* \\
+\quad All users, availability first, retrained & 0.861 & 0.856 & +0.005 (5) & 0.929 & 0.876 & +0.053 (10)* \\
+\bottomrule
+\end{tabular}

@@ -35,6 +35,7 @@ The original datasets are not included. Please obtain them from their authors an
 | `preferences.py` | `rank()` for practical use; finds and repairs contradictory statements |
 | `revision.py` | Sampler, neural-scorer, SLA and confirmation experiments |
 | `lambdamart_lists.py` | LambdaMART trained on 20 lists per user |
+| `requirements_tests.py` | Test users with other SLA thresholds or a sharp availability requirement |
 | `analysis.py` | Statistics, tables and figures |
 | `verify_tables.py` | Independent check of every table against the saved runs |
 | `verify_text.py` | Checks the numbers in the paper's text (needs `qws.csv` and the paper's `main.tex`) |

@@ -1,0 +1,6 @@
+# Protocol v8 (written before the results, 2026-12-30)
+Prompted by review comments. QWS and WS-DREAM, non-linear setting, seeds 0-9, weights as in the main study (M=200). PrefEquiRank-A is the unchanged model of the main study unless stated.
+A. SLA requirements of the test users. No user has an SLA; every user has one with a threshold between the 10th-40th percentile (as in training, where half of the users have one), the 40th-70th, or the 70th-90th percentile of the training values. Criterion random. NDCG@5 is computed over lists with at least one service that meets the SLA (otherwise it is undefined); the share of other lists is reported.
+B. Sharp availability requirement. For some test users the value of availability is 1 if the raw availability is at least 99% and 0 otherwise; their other criteria keep the assumed exponents. Shares of such users: 25%, 50%, 100%. Also: 100%, only users whose estimated weight is largest for availability; and 100% with PrefEquiRank-A retrained on a population of such users.
+Methods: PrefEquiRank-A, SMAA-2, SAW, BWM. Report NDCG@5, gain over SMAA-2, runs won, Wilcoxon p with Holm correction over the conditions of each part and dataset.
+All results are reported whatever they show. The text of the paper changes if they contradict it.

@@ -93,4 +93,10 @@ for f, (l, c) in zip(["ws_first28", "ws_sub28", "ws_all_shared", "ws_strict113",
 F = "supplementary_quantum/"; v = seedmeans(F + "results_cache_v2/kappa1_seed*"); m1 = seedmeans(F + "results_cache/main_seed*_lists*"); ld = seedmeans(F + "results_cache/lowdata_seed*_lists*"); fo = seedmeans(F + "results_cache_four/kappa1_seed*"); q4, tw, q9 = "Equivariant, quantum (VQC)", "Equivariant, classical twin", "Quantum, entangled (new)"; four = [c for c in fo if "uant" in c or "VQC" in c]
 D = [M[s][Q] - M[s][N] for s in SET] + [ld[q4] - ld[tw], m1["abl: VQC, 6 qubits"] - m1[q4], (v[q9] - fo[four[0]]).dropna(), v[q9] - v["Quantum, no entanglement"], v[q9] - v["Classical pairwise"]]
 for i, (d, (l, c)) in enumerate(zip(D, cells("quantum")[-8:])): p = wil(d) * (3 if i == 7 else 1); cmp("quantum", l, [r(d.mean(), 4), r(ci(d)[0], 4), r(ci(d)[1], 4), r(p, 3 if i == 7 else 2)], [x for x in c if x != 200][-4:])
-print(total, "numbers in", 16, "tables recomputed;", bad, "rows differ")
+# other requirements of the test users
+Q_ = {d: read(f"results/requirements/{d}_seed*.csv") for d in ("qws", "ws")}; CO = {"sla": ["none", "10-40", "40-70", "70-90"], "step": ["25%", "50%", "100%", "100%, availability first", "100%, retrained", "100%, availability first, retrained"]}; got = [v for a, v in cells("requirements")]; got = [v for v in got if len(v) >= 8]; k = 0
+for part, cs in CO.items():
+    E_ = {(d, c): (lambda x: x.sort_values("seed"))(Q_[d][(Q_[d].part == part) & (Q_[d].condition == c)]) for d in Q_ for c in cs}; PV = {d: holm([wil(E_[d, c][A] - E_[d, c][S2]) for c in cs]) for d in Q_}
+    for j, c in enumerate(cs): cmp("requirements", c, [x for d in Q_ for x in [r(E_[d, c][A].mean()), r(E_[d, c][S2].mean()), r((E_[d, c][A] - E_[d, c][S2]).mean()), int((E_[d, c][A] > E_[d, c][S2]).sum())] + star(PV[d][j])], got[k]); k += 1
+assert k == len(got) == 10
+print(total, "numbers in", 17, "tables recomputed;", bad, "rows differ")
