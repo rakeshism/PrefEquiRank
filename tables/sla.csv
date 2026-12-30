@@ -1,0 +1,9 @@
+setting,model,rule,seed,share,lists,ndcg5,max_abs_score
+qws_interacting,PrefEquiRank,"no penalty, no rule",4.5,0.9229545056108048,230.3,0.8733969175713436,25.355136622295948
+qws_interacting,PrefEquiRank,"penalty of 1, no rule",4.5,0.0,230.3,0.8981002003876718,25.355136622295948
+qws_interacting,PrefEquiRank-A (additive),"no penalty, no rule",4.5,0.9301772836593912,230.3,0.873265959564194,18.12819309234619
+qws_interacting,PrefEquiRank-A (additive),"penalty of 1, no rule",4.5,0.0,230.3,0.8989776481295054,18.12819309234619
+qws_main,PrefEquiRank,"no penalty, no rule",4.5,0.9311021654601749,230.3,0.8739979888720081,22.81333163259919
+qws_main,PrefEquiRank,"penalty of 1, no rule",4.5,0.0,230.3,0.8989076764512778,22.81333163259919
+qws_main,PrefEquiRank-A (additive),"no penalty, no rule",4.5,0.9421851486267089,230.3,0.8750464229740453,18.088025283813476
+qws_main,PrefEquiRank-A (additive),"penalty of 1, no rule",4.5,0.0,230.3,0.9013884187480663,18.088025283813476

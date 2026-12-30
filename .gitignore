@@ -1,0 +1,8 @@
+# datasets are not redistributed here, see README
+qws.csv
+rtMatrix.txt
+tpMatrix.txt
+full.npz
+my_results/
+__pycache__/
+.ipynb_checkpoints/

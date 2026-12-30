@@ -1,0 +1,7 @@
+seed,variant,ndcg5,lists_changed_by_order
+2,Full model,0.8993890114841903,0.0
+2,Without the multi-criteria prior,0.8788511549116717,0.0
+2,Without preference input to the network,0.89808299405758,0.0
+2,Without list context,0.9001583465479905,0.0
+2,Without the bottleneck layer,0.9001664435958046,0.0
+2,Plain network over the list (not equivariant),0.8228495440941902,1.0

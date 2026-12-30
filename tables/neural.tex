@@ -1,0 +1,16 @@
+\begin{tabular}{p{0.60\columnwidth}cc}
+\toprule
+ & Non-linear & Interacting \\
+\midrule
+Full neural scorer & 0.899 & 0.898 \\
+Another user's centroid in the network & 0.898 & 0.897 \\
+Another user's centroid in the prior & 0.857 & 0.860 \\
+Another list as context & 0.899 & 0.898 \\
+Retrained without preference input and context & 0.899 & 0.896 \\
+Prior alone (weighted sum) & 0.871 & 0.860 \\
+Network correction alone & 0.729 & 0.764 \\
+\midrule
+Correction: value functions common to all & 0.955 & 0.952 \\
+Total score: common and weighted functions & 0.996 & 0.994 \\
+\bottomrule
+\end{tabular}

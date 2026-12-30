@@ -1,0 +1,5 @@
+seed,setting,model,rule,share,lists,ndcg5,max_abs_score
+6,qws_main,PrefEquiRank-A (additive),"penalty of 1, no rule",0.0,219,0.9075820373818707,17.891725540161133
+6,qws_main,PrefEquiRank-A (additive),"no penalty, no rule",0.9360730593607306,219,0.8805501898976806,17.891725540161133
+6,qws_main,PrefEquiRank,"penalty of 1, no rule",0.0,219,0.9082033353965596,22.975192752453122
+6,qws_main,PrefEquiRank,"no penalty, no rule",0.9360730593607306,219,0.8813486004327853,22.975192752453122

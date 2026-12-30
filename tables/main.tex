@@ -1,0 +1,24 @@
+\begin{tabular}{lccc}
+\toprule
+Method & QWS non-linear & QWS interacting & WS-DREAM non-linear \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Preference-driven (no training labels)}} \\
+TOPSIS & 0.803 $\pm$ 0.012 & 0.789 $\pm$ 0.014 & 0.866 $\pm$ 0.034 \\
+VIKOR & 0.821 $\pm$ 0.012 & 0.808 $\pm$ 0.013 & 0.884 $\pm$ 0.020 \\
+HFBWM & 0.855 $\pm$ 0.017 & 0.845 $\pm$ 0.018 & 0.906 $\pm$ 0.027 \\
+Fuzzy TOPSIS & 0.858 $\pm$ 0.015 & 0.847 $\pm$ 0.016 & 0.917 $\pm$ 0.026 \\
+BWM & 0.870 $\pm$ 0.015 & 0.859 $\pm$ 0.017 & 0.918 $\pm$ 0.025 \\
+SAW & 0.871 $\pm$ 0.015 & 0.860 $\pm$ 0.016 & 0.919 $\pm$ 0.025 \\
+SMAA-2 & 0.874 $\pm$ 0.014 & 0.863 $\pm$ 0.016 & 0.921 $\pm$ 0.023 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Supervised (trained on utility labels)}} \\
+LambdaMART & 0.900 $\pm$ 0.012 & 0.899 $\pm$ 0.013 & 0.935 $\pm$ 0.020 \\
+PrefEquiRank-Q & 0.899 $\pm$ 0.013 & 0.897 $\pm$ 0.014 & 0.937 $\pm$ 0.020 \\
+PrefEquiRank-N & 0.899 $\pm$ 0.014 & 0.898 $\pm$ 0.014 & 0.936 $\pm$ 0.021 \\
+\textbf{PrefEquiRank-A} & \textbf{0.901 $\pm$ 0.011} & \textbf{0.899 $\pm$ 0.014} & \textbf{0.942 $\pm$ 0.018} \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Oracle references (not usable in practice)}} \\
+True value functions, stated preferences & 0.903 $\pm$ 0.011 & 0.904 $\pm$ 0.013 & 0.945 $\pm$ 0.017 \\
+True utility, true weights & 1.000 & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}

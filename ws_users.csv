@@ -1,0 +1,340 @@
+user,country,network
+0,United States,AS7018
+1,United States,AS7018
+2,Japan,AS4713
+3,United States,AS17
+4,United States,AS17
+5,United States,AS131
+6,United States,AS131
+7,United States,AS131
+8,United States,AS88
+9,United States,AS88
+10,United States,AS5739
+11,United States,AS5739
+12,United States,AS5739
+13,United States,AS1249
+14,United States,AS1249
+15,United States,AS160
+16,United States,AS160
+17,United States,AS6510
+18,United States,AS6510
+19,United States,AS4201
+20,United States,AS9
+21,United States,AS73
+22,United States,AS73
+23,United States,AS73
+24,United States,AS73
+25,United States,AS5723
+26,United States,AS5723
+27,United States,AS6356
+28,United States,AS6356
+29,United Kingdom,AS786
+30,Canada,AS22950
+31,Canada,AS22950
+32,United States,AS23329
+33,United States,AS2552
+34,United States,AS2552
+35,United States,AS2552
+36,United States,AS3
+37,United States,AS8
+38,United States,AS8
+39,United States,AS14
+40,United States,AS14
+41,United States,AS14
+42,United States,AS46
+43,United States,AS27
+44,United States,AS27
+45,United States,AS18
+46,United States,AS18
+47,United States,AS18
+48,United States,AS18
+49,United States,AS26
+50,United States,AS26
+51,United States,AS26
+52,United States,AS156
+53,United States,AS156
+54,United States,AS103
+55,United States,AS18515
+56,United States,AS16461
+57,United States,AS20162
+58,United States,AS20162
+59,United States,AS2701
+60,United States,AS3112
+61,United States,AS4385
+62,United States,AS4385
+63,United States,AS2496
+64,United States,AS2496
+65,United States,AS3388
+66,Norway,AS224
+67,Norway,AS224
+68,United States,AS7212
+69,Germany,AS553
+70,Germany,AS553
+71,United States,AS693
+72,United States,AS693
+73,United States,AS7896
+74,United States,AS7896
+75,Canada,AS12093
+76,Canada,AS12093
+77,Italy,AS137
+78,Germany,AS680
+79,Germany,AS680
+80,Italy,AS137
+81,Spain,AS766
+82,Sweden,AS1653
+83,Germany,AS680
+84,Germany,AS8365
+85,Germany,AS8365
+86,Germany,AS8365
+87,Switzerland,AS559
+88,Switzerland,AS559
+89,Austria,AS760
+90,Austria,AS760
+91,Italy,AS137
+92,Italy,AS137
+93,United States,AS52
+94,United States,AS52
+95,United States,AS31
+96,United States,AS31
+97,Germany,AS680
+98,Germany,AS680
+99,Germany,AS680
+100,United States,AS5661
+101,United States,AS5661
+102,United States,AS5661
+103,United States,AS5661
+104,France,AS1938
+105,France,AS1938
+106,United States,AS7939
+107,United States,AS7939
+108,United States,AS7377
+109,United States,AS7377
+110,Israel,AS378
+111,Israel,AS378
+112,Japan,AS4730
+113,Japan,AS2501
+114,United Kingdom,AS786
+115,United Kingdom,AS786
+116,Germany,AS553
+117,Germany,AS553
+118,Germany,AS680
+119,Germany,AS680
+120,Puerto Rico,AS5786
+121,Puerto Rico,AS5786
+122,Singapore,AS7472
+123,Singapore,AS7472
+124,Singapore,AS7472
+125,United States,AS11399
+126,United States,AS11399
+127,United States,AS11399
+128,United States,AS11399
+129,Hong Kong,AS3661
+130,Hong Kong,AS3661
+131,Hong Kong,AS3661
+132,Germany,AS680
+133,Germany,AS680
+134,United States,AS22742
+135,Spain,AS766
+136,United States,AS209
+137,United States,AS209
+138,Austria,AS1110
+139,Austria,AS1110
+140,United States,AS22925
+141,United States,AS22925
+142,Germany,AS12816
+143,Germany,AS12816
+144,United Kingdom,AS786
+145,United Kingdom,AS786
+146,France,AS776
+147,France,AS776
+148,Germany,AS680
+149,Germany,AS680
+150,Germany,AS680
+151,Germany,AS680
+152,Germany,AS680
+153,Germany,AS680
+154,Greece,AS8522
+155,Greece,AS8522
+156,Taiwan,AS17716
+157,Taiwan,AS17716
+158,Taiwan,AS17716
+159,Taiwan,AS18047
+160,Taiwan,AS1659
+161,Taiwan,AS1659
+162,United States,AS20130
+163,United States,AS19262
+164,United States,AS19262
+165,United States,AS11318
+166,United States,AS11318
+167,Germany,AS680
+168,Germany,AS680
+169,United States,AS36375
+170,United States,AS36375
+171,United States,AS36375
+172,United States,AS237
+173,United States,AS237
+174,Germany,AS680
+175,Germany,AS680
+176,Germany,AS680
+177,Germany,AS680
+178,Canada,AS16462
+179,Canada,AS239
+180,Canada,AS239
+181,Canada,AS239
+182,Austria,AS1111
+183,Austria,AS1111
+184,"Korea, Republic of",AS1781
+185,United States,AS217
+186,Greece,AS3323
+187,Greece,AS3323
+188,Czech Republic,AS2852
+189,Spain,AS13041
+190,Spain,AS13041
+191,United States,AS2900
+192,Greece,AS5408
+193,Greece,AS5408
+194,Poland,AS9112
+195,Poland,AS9112
+196,Japan,AS17932
+197,Japan,AS17932
+198,United States,AS13371
+199,United States,AS13371
+200,France,AS2200
+201,France,AS2200
+202,United States,AS16889
+203,United States,AS16889
+204,Poland,AS8970
+205,Poland,AS8970
+206,United States,AS87
+207,United States,AS87
+208,Hungary,AS2012
+209,United States,AS55
+210,United States,AS3450
+211,Spain,AS766
+212,Japan,AS2500
+213,Japan,AS2500
+214,Japan,AS2500
+215,Japan,AS2500
+216,Uruguay,AS1797
+217,Uruguay,AS1797
+218,United States,AS46
+219,United States,AS46
+220,United States,AS25
+221,United States,AS25
+222,United States,AS25
+223,United States,AS25
+224,United States,AS25
+225,United States,AS25
+226,United States,AS6106
+227,United States,AS6192
+228,United States,AS6192
+229,United States,AS3512
+230,United States,AS3512
+231,United States,AS32
+232,United States,AS264
+233,United States,AS264
+234,Canada,AS15318
+235,Germany,AS680
+236,Germany,AS680
+237,Switzerland,AS559
+238,Switzerland,AS559
+239,Switzerland,AS559
+240,Switzerland,AS559
+241,Switzerland,AS559
+242,Switzerland,AS559
+243,Switzerland,AS559
+244,United States,AS29825
+245,United States,AS29825
+246,United States,AS786
+247,United States,AS71
+248,United States,AS71
+249,United States,AS71
+250,Ireland,AS1213
+251,Ireland,AS1213
+252,Portugal,AS1930
+253,Portugal,AS1930
+254,Portugal,AS1930
+255,Spain,AS766
+256,Norway,AS224
+257,Norway,AS224
+258,Finland,AS1741
+259,Finland,AS1741
+260,Finland,AS1741
+261,Germany,AS680
+262,Germany,AS680
+263,Germany,AS680
+264,Germany,AS553
+265,France,AS2200
+266,France,AS2200
+267,France,AS2200
+268,Hungary,AS1955
+269,United Kingdom,AS786
+270,Poland,AS12464
+271,Poland,AS12464
+272,United Kingdom,AS786
+273,United Kingdom,AS786
+274,Cyprus,AS3268
+275,Cyprus,AS3268
+276,Czech Republic,AS2852
+277,Czech Republic,AS2852
+278,Poland,AS5617
+279,Poland,AS5617
+280,Poland,AS5617
+281,Poland,AS5617
+282,Poland,AS5617
+283,Poland,AS5617
+284,Germany,AS680
+285,Germany,AS680
+286,United States,AS292
+287,United States,AS292
+288,United States,AS59
+289,United States,AS59
+290,United States,AS59
+291,Canada,AS10965
+292,Canada,AS10965
+293,United States,AS4983
+294,United States,AS4983
+295,United States,AS14325
+296,Brazil,AS1916
+297,Brazil,AS10881
+298,Brazil,AS1916
+299,Brazil,AS1916
+300,Japan,AS7660
+301,Japan,AS7660
+302,China,AS4538
+303,Japan,AS2500
+304,Japan,AS2500
+305,Japan,AS2500
+306,Japan,AS2500
+307,Japan,AS2500
+308,United States,AS33
+309,United States,AS33
+310,United States,AS33
+311,United States,AS6431
+312,United States,AS3390
+313,United States,AS3390
+314,United States,AS111
+315,United States,AS111
+316,Canada,AS32157
+317,United States,AS4
+318,United States,AS4
+319,United States,AS4
+320,United States,AS4
+321,United States,AS36859
+322,United States,AS36859
+323,United States,AS46357
+324,United States,AS46357
+325,"Korea, Republic of",AS18176
+326,"Korea, Republic of",AS18176
+327,"Korea, Republic of",AS18176
+328,Germany,AS680
+329,Germany,AS680
+330,Slovenia,AS2107
+331,Russian Federation,AS12925
+332,United States,AS2497
+333,United States,AS2497
+334,United States,AS237
+335,United States,AS237
+336,United States,AS7132
+337,United States,AS7132
+338,United States,AS38

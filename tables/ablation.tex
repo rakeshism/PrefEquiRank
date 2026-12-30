@@ -1,0 +1,12 @@
+\begin{tabular}{p{0.46\columnwidth}ccc}
+\toprule
+Variant & NDCG@5 & Change & 95\% interval \\
+\midrule
+Full model & 0.899 & -- & -- \\
+Without the multi-criteria prior & 0.878 & $-$0.020 & [$-$0.025, $-$0.016] \\
+Without preference input to the network & 0.897 & $-$0.002 & [$-$0.004, 0.001] \\
+Without list context & 0.898 & $-$0.001 & [$-$0.003, 0.002] \\
+Without the bottleneck layer & 0.899 & +0.000 & [$-$0.002, 0.003] \\
+Plain network over the list (not equivariant) & 0.829 & $-$0.070 & [$-$0.076, $-$0.064] \\
+\bottomrule
+\end{tabular}
